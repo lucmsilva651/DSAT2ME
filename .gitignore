@@ -1,0 +1,27 @@
+# Build outputs
+/build/
+/build-cmake/
+/dist/
+*.jar
+*.jad
+*.class
+
+# Python (proxy)
+__pycache__/
+*.py[cod]
+*.log
+
+# Downloaded source data for the generators
+*.geojson
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local notes
+*.local

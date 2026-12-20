@@ -1,0 +1,12 @@
+MIDlet-Name: DSAT2ME
+MIDlet-Version: @VERSION@
+MIDlet-Vendor: Lucas Gabriel (lucmsilva)
+MIDlet-1: DSAT2ME,/icon.png,com.lucmsilva.dsat2me.DsatMidlet
+MIDlet-Icon: /icon.png
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Description: GOES-19 DSAT/CPTEC-INPE J2ME viewer.
+MIDlet-Info-URL: https://lucmsilva651.github.io/DSAT2ME
+MIDlet-Permissions-Opt: javax.microedition.io.Connector.http
+
+DSAT2ME-Base-URL: @BASE_URL@

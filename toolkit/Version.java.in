@@ -1,0 +1,10 @@
+package com.lucmsilva.dsat2me;
+
+/** Gerado no build a partir de version.txt. Nao editar a mao. */
+public final class Version {
+    public static final String VERSION = "@VERSION@";
+    public static final String USER_AGENT =
+        "DSAT2ME/" + VERSION +
+        " (J2ME; MIDP-2.0; +https://github.com/lucmsilva651/DSAT2ME)";
+    private Version() {}
+}
